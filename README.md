@@ -2,6 +2,7 @@
 
 Un'applicazione web leggera e intuitiva progettata per aiutare gli insegnanti della scuola primaria a creare verifiche di matematica personalizzate in pochi secondi. Lo strumento genera fogli A4 in formato PDF pronti per la stampa, con una griglia strutturata per facilitare il calcolo in colonna.
 
+
 ✨ Funzionalità Principali
 
 Generazione Intelligente: Crea automaticamente 20 operazioni bilanciate (10 senza cambio e 10 con cambio).
@@ -14,6 +15,7 @@ Griglia per Incolonnamento: Il PDF include label (da, u), linee di separazione e
 
 Personalizzazione Totale: Puoi aggiungere, modificare o eliminare singole operazioni fino a un massimo di 10 per sezione.
 
+
 🚀 Tecnologie Utilizzate
 
 Il progetto è sviluppato interamente in ambito Front-end, rendendolo veloce e sicuro (i dati non lasciano mai il browser dell'utente):
@@ -25,6 +27,7 @@ Tailwind CSS (per un'interfaccia moderna e pulita)
 JavaScript (ES6+) (logica di validazione e manipolazione DOM)
 
 jsPDF (libreria per la generazione dinamica dei documenti PDF)
+
 
 🛠️ Installazione e Utilizzo
 
@@ -39,6 +42,7 @@ Apri il file index.html in qualsiasi browser moderno.
 
 Personalizza le operazioni e clicca su "Genera PDF".
 
+
 📖 Struttura del PDF
 
 Il documento generato è ottimizzato per la stampa A4 e include:
@@ -51,8 +55,10 @@ Sezione 2: Operazioni con cambio (con box dedicato per il riporto).
 
 Numerazione delle versioni a fondo pagina per una facile distribuzione in classe.
 
+
 🤝 Contributi
 
 I contributi sono i benvenuti! Se hai suggerimenti per nuove funzionalità (es. divisioni, sottrazioni con prestito) o trovi dei bug, apri una Issue o invia una Pull Request.
+
 
 Realizzato con ❤️ per la scuola primaria.
